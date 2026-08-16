@@ -38,11 +38,11 @@ OPENROUTER_API_KEY=sk-or-v1-TU_CLAVE_AQUI
 OPENROUTER_MODEL=google/gemini-2.0-flash-exp:free
 
 # 2. Configuración de Google Sheets
-GOOGLE_SHEET_ID=1QiIcj-8c7C0tbcE4C8KPsh6pEepqpZ-xtJdzhdOWSwY
-GOOGLE_SHEET_TAB_NAME=Comidas
+GOOGLE_SHEET_ID=
+GOOGLE_SHEET_TAB_NAME=
 
 # 3. Credenciales de la Service Account de Google Cloud
-GOOGLE_SERVICE_ACCOUNT_EMAIL=tcapp-test@gen-lang-client-0835313929.iam.gserviceaccount.com
+GOOGLE_SERVICE_ACCOUNT_EMAIL=
 GOOGLE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\n"
 ```
 
